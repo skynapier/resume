@@ -89,7 +89,7 @@ export function KobanResume({ page = 1 }: KobanResumeProps) {
         {/* Summary as code-comment */}
         <div style={{ ...S.mono, marginTop: 10, fontSize: 10.8, lineHeight: 1.35, color: "var(--ink-soft)", whiteSpace: "pre" }}>
 {`/**
- * Engineer at Xero with 5+ years building production systems in .NET and AWS. My current work spans
+ * Engineer at Xero with 6 years building production systems in .NET and AWS. My current work spans
  * MCP architecture, accounting tools for AI assistants, and traffic analysis across the platform.
  *
  * I write technical proposals, lead team design discussions, and turn decisions into scoped tickets.

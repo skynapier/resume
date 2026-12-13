@@ -145,7 +145,7 @@ export function MobileResume() {
 
       <MobileSection title="## profile">
         <p>
-          Software engineer with 5+ years shipping production .NET and AWS systems, currently at Xero on AI/MCP work.
+          Software engineer with 6 years shipping production .NET and AWS systems, currently at Xero on AI/MCP work.
           Comfortable owning features end to end: design, delivery, and post launch quality.
         </p>
         <p>
